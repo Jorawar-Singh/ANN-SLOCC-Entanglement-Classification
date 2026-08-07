@@ -5,9 +5,11 @@ https://arxiv.org/abs/2411.11330
 \
 If you use this code, please consider citing the article.
 
-Notebook 1 - Data and Features contains code for generating quantum states, extracting and analysing features (density matrix elements) for the ANN Models. It exports the training and test datasets for the ANN Model.
+Notebook 1 - Data and Features contains code for generating quantum states, extracting and analyzing features (density matrix elements) for the ANN Models. It exports the training and test datasets for the ANN Model.
 \
-Notebook 2 - ANN Models cointains the code for ANN Model creation, training, and evaluation for SLOCC and GME Classification problem.
+Notebook 2 - Data and Features contains code for generating quantum states, extracting and analyzing features (ket vector elements) for the ANN Models. It exports the training and test datasets for the ANN Model.
+\
+Notebook 3 - ANN Models contains the code for ANN Model creation, training, and evaluation for SLOCC and GME Classification problem.
 
 \
 \
